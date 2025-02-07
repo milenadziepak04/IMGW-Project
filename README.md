@@ -20,6 +20,7 @@ Aby uruchomić projekt należy wykonać następujące kroki:
 -Wykonanie komendy 'make env',
 -Uruchomienie programu np. za pomocą komendy 'mycli full',
 ![image](https://github.com/user-attachments/assets/1ba34af7-5c3c-4db0-aab4-a7c0a4035ef8)
+
 -Wybranie przedziału lub roku, dla którego chcemy wykonać analizę,
 -Wybranie miesiąca, dla którego chcemy wykonać analizę,
 -Wybranie stacji (1 lub wiele).
