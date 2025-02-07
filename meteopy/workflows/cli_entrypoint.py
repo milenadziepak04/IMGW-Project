@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
+
 import typer
 
 from meteopy.consts.dirs import ROOT_URL, SEPARATED_DIR
@@ -17,7 +18,7 @@ from meteopy.statistics.imgw_statistics import IMGWStatistics
 app = typer.Typer()
 
 
-def download_data():
+def download_data() -> tuple[str, str]:
     DataFetcher = IMGWDataFetcher()
 
     DataFetcher.fetch()
@@ -35,7 +36,7 @@ def download_data():
     return Filename1, Filename2
 
 
-def generate_basic_summary():
+def generate_basic_summary() -> tuple[IMGWDataVisualizer, str]:
     Filename1, Filename2 = download_data()
     Output_folder = Filename2[4:]
     Separated_data_path = f"{SEPARATED_DIR}\\{Output_folder}"
@@ -50,7 +51,7 @@ def generate_basic_summary():
     return EdaVisualizer, Output_folder
 
 
-def run_full_analysis():
+def run_full_analysis() -> None:
     EdaVisualizer, Output_folder = generate_basic_summary()
     StatisticsObject = IMGWStatistics(EdaVisualizer.userlist, Output_folder)
     StatisticsObject.calculate_basic_stats(EdaVisualizer.measurement)

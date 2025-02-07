@@ -31,8 +31,8 @@ class IMGWDataVisualizer:
         self.period = output_dir
         self.output_dir = os.path.join(CHARTS_DIR, output_dir)
         self.userlist: list[str] = []
-        self.number_of_measurement = None
-        self.measurement = None
+        self.number_of_measurement: int | None = None
+        self.measurement: str | None = None
         self.logger = _logger
 
         os.makedirs(self.output_dir, exist_ok=True)
@@ -69,7 +69,7 @@ class IMGWDataVisualizer:
 
         self.logger.info(f"Wybrane stacje: {self.userlist}")
 
-    def select_measurement(self):
+    def select_measurement(self) -> None:
         """Pozwala użytkownikowi wybrać parameter pomiarowy do analizy."""
         print("Dostępne pomiary:")
         for i, measurement in enumerate(DATA_COLUMNS, 1):
@@ -86,7 +86,7 @@ class IMGWDataVisualizer:
             except (ValueError, IndexError):
                 self.logger.error("Nieprawidłowy wybór. Spróbuj ponownie.")
 
-    def plot_time_series(self, data_folder: str):
+    def plot_time_series(self, data_folder: str) -> None:
         """Tworzy wykres szeregów czasowych dla wybranego parametru dla wybranych stacji.
 
         :param data_folder: Folder zawierający pliki CSV z danymi pomiarowymi.
@@ -117,7 +117,7 @@ class IMGWDataVisualizer:
 
             self.plot_distribution(station_data, self.measurement, station)
 
-    def plot_distribution(self, dataframe: pd.DataFrame, column: str, station: str):
+    def plot_distribution(self, dataframe: pd.DataFrame, column: str, station: str) -> None:
         """Tworzy histogram i wykres pudełkowy dla wybranego parametru."""
         for plot_type in ["histogram", "boxplot"]:
             plot_folder = os.path.join(self.output_dir, plot_type)
@@ -138,8 +138,10 @@ class IMGWDataVisualizer:
             plt.close()
             self.logger.info(f"Zapisano {plot_type}: {output_file}")
 
-    def get_y_label(self):
+    def get_y_label(self) -> str:
         """Zwraca odpowiednią jednostkę dla danego pomiaru."""
+        if self.number_of_measurement is None:
+            return ""
         y_labels = {
             1: "Temperatura [°C]",
             5: "Temperatura [°C]",

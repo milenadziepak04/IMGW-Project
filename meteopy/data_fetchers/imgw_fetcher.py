@@ -9,15 +9,15 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 import zipfile
 
 import requests
-from consts.dirs import DOWNLOADED_DIR
 
+from meteopy.consts.dirs import DOWNLOADED_DIR
 from meteopy.utils.logging import get_logger
 
 _logger = get_logger(__name__)
 
 
 class IMGWDataFetcher:
-    def __init__(self):
+    def __init__(self) -> None:
         self.logger = _logger
 
     MOZLIWE_PRZEDZIALY = [
@@ -59,7 +59,7 @@ class IMGWDataFetcher:
 
     MOZLIWE_MIESIACE = [f"{i:02d}" for i in range(1, 13)]
 
-    def fetch(self):
+    def fetch(self) -> None:
         """Pozwala użytkownikowi wybrać rok lub przedział lat, dla których zostaną pobrane dane.
 
         Funkcja obsługuje zarówno pojedyncze lata (2001-2024), jak i przedziały pięcioletnie (1951-2000).
@@ -101,7 +101,7 @@ class IMGWDataFetcher:
         except Exception as e:
             self.logger.error(f"Błąd podczas fetchowania danych: {e}")
 
-    def _wybierz_przedzial(self):
+    def _wybierz_przedzial(self) -> str:
         """Pozwala użytkownikowi wybrać przedział lat lub rok."""
         while True:
             rok = input(f"Podaj rok/przedział.\n Możliwe lata: {', '.join(self.MOZLIWE_PRZEDZIALY)}\n")
@@ -110,7 +110,7 @@ class IMGWDataFetcher:
                 return rok
             self.logger.warning("Podany rok jest nieprawidłowy. Spróbuj ponownie.")
 
-    def _wybierz_rok_z_przedzialu(self, przedzial):
+    def _wybierz_rok_z_przedzialu(self, przedzial: str) -> str:
         """Dla wybranego przedziału pozwala użytkownikowi wybrać konkretny rok."""
         start, end = map(int, przedzial.split("_"))
         mozliwe_lata = [str(r) for r in range(start, end + 1)]
@@ -122,7 +122,7 @@ class IMGWDataFetcher:
                 return rok
             self.logger.warning("Podany rok jest nieprawidłowy. Spróbuj ponownie.")
 
-    def _wybierz_miesiac(self):
+    def _wybierz_miesiac(self) -> str:
         """Pozwala użytkownikowi wybrać miesiąc dla danego roku."""
         while True:
             miesiac = input("Podaj miesiąc (np. 01 dla stycznia): ")
@@ -131,7 +131,7 @@ class IMGWDataFetcher:
                 return miesiac
             self.logger.warning("Podany miesiąc jest nieprawidłowy. Spróbuj ponownie.")
 
-    def download_file(self, url: str, unzip: bool = True):
+    def download_file(self, url: str, unzip: bool = True) -> None:
         """Pobiera plik z podanego adresu URL i zapisuje go w odpowiednim katalogu. Jeśli plik jest archiwum ZIP i
         parameter `unzip` jest ustawiony na `True`, plik zostanie wypakowany.
 

@@ -20,9 +20,9 @@ class IMGWDataHandler:
 
     def __init__(self) -> None:
         self.logger = _logger
-        self.station_list = []
-        self.current_period = None
-        self.main_folder = None
+        self.station_list: list[str] = []
+        self.current_period: str = None
+        self.main_folder: str | None = None
 
     def process_data(self, dataframe: pd.DataFrame) -> pd.DataFrame:
         """Przetwarza dane meteorologiczne, uzupełniając brakujące wartości.

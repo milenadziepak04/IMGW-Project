@@ -4,10 +4,10 @@ import os
 
 import matplotlib.pyplot as plt
 import pandas as pd
-from meteopy.consts.dirs import ALL_STATIONS_DIR, CHARTS_DIR
-from meteopy.consts.lists import DATA_COLUMNS
 from sklearn.linear_model import LinearRegression
 
+from meteopy.consts.dirs import ALL_STATIONS_DIR, CHARTS_DIR
+from meteopy.consts.lists import DATA_COLUMNS
 from meteopy.utils.logging import get_logger
 
 _logger = get_logger(__name__)

@@ -3,9 +3,9 @@ from __future__ import annotations
 import os
 
 import pandas as pd
-from meteopy.consts.dirs import SEPARATED_DIR, STATISTICS_DIR
-from consts.lists import DATA_COLUMNS
 
+from meteopy.consts.dirs import SEPARATED_DIR, STATISTICS_DIR
+from meteopy.consts.lists import DATA_COLUMNS
 from meteopy.utils.logging import get_logger
 
 _logger = get_logger(__name__)

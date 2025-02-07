@@ -10,7 +10,7 @@ from meteopy.consts.dirs import LOGS_DIR
 
 
 # Dodaje loggera (pliki zapisuja sie z daną data)
-def get_logger(name: str) -> Logger:
+def get_logger(name: str) -> logging.Logger:
     logger = logging.getLogger(name)
     if not logger.hasHandlers():
         stream_handler = logging.StreamHandler()
