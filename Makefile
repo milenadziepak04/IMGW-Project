@@ -28,10 +28,11 @@ setup-pre-commit:
 
 .PHONY: setup-editable  ## Installs the project in an editable mode
 setup-editable:
-	$(CONDA_ACTIVATE) && pip install -e .
+	pip install -e .
 
 .PHONY: env  ## Creates local environment and installs pre-commit hooks
 env: conda-lock-install setup-pre-commit setup-editable
+
 
 .PHONY: remove-env  ## Removes current conda environment
 remove-env:

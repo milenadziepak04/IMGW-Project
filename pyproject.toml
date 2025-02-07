@@ -8,7 +8,7 @@ version = "0.0.1"
 requires-python = '>=3.12.0'
 description = "Pakiet do pobierania, przetwarzania i analizy danych meteorologicznych z IMGW."
 authors = [
-    { name = "Jakub Staszel", email = "jstaszel@agh.edu.pl" }
+    { name = "Milena Dziepak", email = "mdziepak@agh.student.edu.pl" }
 ]
 
 [tool.setuptools.packages.find]
@@ -199,3 +199,6 @@ recursive = true
 wrap-summaries = 120
 wrap-descriptions = 120
 blank = true
+
+[project.scripts]
+mycli = "meteopy.workflows.cli_entrypoint:app"

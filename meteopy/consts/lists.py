@@ -1,0 +1,60 @@
+from __future__ import annotations
+
+COLUMNS_FILE1 = [
+    "Kod stacji",
+    "Nazwa stacji",
+    "Rok",
+    "Miesiąc",
+    "Dzień",
+    "Średnia dobowa temperatura [°C]",
+    "Status pomiaru TEMP",
+    "Średnia dobowa wilgotność względna [%]",
+    "Status pomiaru WLGS",
+    "Średnia dobowa prędkość wiatru [m/s]",
+    "Status pomiaru FWS",
+    "Średnie dobowe zachmurzenie ogólne [oktanty]",
+    "Status pomiaru NOS",
+]
+
+COLUMNS_FILE2 = [
+    "Kod stacji",
+    "Nazwa stacji",
+    "Rok",
+    "Miesiąc",
+    "Dzień",
+    "Maksymalna temperatura dobowa [°C]",
+    "Status pomiaru TMAX",
+    "Minimalna temperatura dobowa [°C]",
+    "Status pomiaru TMIN",
+    "Średnia temperatura dobowa [°C]",
+    "Status pomiaru STD",
+    "Temperatura minimalna przy gruncie [°C]",
+    "Status pomiaru TMIN_G",
+    "Suma dobowa opadów [mm]",
+    "Status pomiaru SMDB",
+    "Rodzaj opadu [S/W]",
+    "Wysokość pokrywy śnieżnej [cm]",
+    "Status pomiaru PKSN",
+]
+DATA_COLUMNS = [
+    "Średnia dobowa temperatura [°C]",
+    "Średnia dobowa wilgotność względna [%]",
+    "Średnia dobowa prędkość wiatru [m/s]",
+    "Średnie dobowe zachmurzenie ogólne [oktanty]",
+    "Maksymalna temperatura dobowa [°C]",
+    "Minimalna temperatura dobowa [°C]",
+    "Temperatura minimalna przy gruncie [°C]",
+    "Suma dobowa opadów [mm]",
+    "Wysokość pokrywy śnieżnej [cm]",
+]
+STATUS_COLUMNS = [
+    "Status pomiaru TEMP",
+    "Status pomiaru WLGS",
+    "Status pomiaru FWS",
+    "Status pomiaru NOS",
+    "Status pomiaru TMAX",
+    "Status pomiaru TMIN",
+    "Status pomiaru TMIN_G",
+    "Status pomiaru SMDB",
+    "Status pomiaru PKSN",
+]

@@ -1,0 +1,212 @@
+2025-02-06 20:29:25,976 - meteopy.data_fetchers.imgw_fetcher - INFO - Wybrano poprawny rok/przedzia³: 2004
+2025-02-06 20:29:27,923 - meteopy.data_fetchers.imgw_fetcher - INFO - Wybrano poprawny miesi¹c: 04
+2025-02-06 20:29:27,923 - meteopy.data_fetchers.imgw_fetcher - INFO - Pobieranie danych dla: 2004, 04
+2025-02-06 20:29:27,923 - meteopy.data_fetchers.imgw_fetcher - INFO - Pobieranie pliku z URL: https://danepubliczne.imgw.pl/data/dane_pomiarowo_obserwacyjne/dane_meteorologiczne/dobowe/klimat//2004//2004_04_k.zip
+2025-02-06 20:29:28,486 - meteopy.data_fetchers.imgw_fetcher - INFO - Pobrano plik: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\downloaded\2004_04_k.zip
+2025-02-06 20:29:28,548 - meteopy.data_fetchers.imgw_fetcher - INFO - Plik C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\downloaded\2004_04_k.zip zostal wypakowany.
+2025-02-06 20:29:28,711 - meteopy.preprocessing.imgw_handler - INFO - Pliki CSV zosta³y wczytane poprawnie.
+2025-02-06 20:29:28,711 - meteopy.preprocessing.imgw_handler - INFO - Rozpoczynam przetwarzanie danych.
+2025-02-06 20:29:29,375 - meteopy.preprocessing.imgw_handler - INFO - Przetwarzanie danych zakoñczone.
+2025-02-06 20:29:29,527 - meteopy.preprocessing.imgw_handler - INFO - Po³¹czone dane zapisano w C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\all_stations\04_2004\all_stations.csv
+2025-02-06 20:29:29,543 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BALIGRÓD-MCHAWA.csv
+2025-02-06 20:29:29,555 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BARWINEK.csv
+2025-02-06 20:29:29,563 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BEZEK.csv
+2025-02-06 20:29:29,568 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BIA£OWIE¯A.csv
+2025-02-06 20:29:29,620 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BIEBRZA-PIEÑCZYKÓWEK.csv
+2025-02-06 20:29:29,628 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BIECZ-GRUDNA.csv
+2025-02-06 20:29:29,628 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BIERUÑ STARY.csv
+2025-02-06 20:29:29,645 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BODZENTYN.csv
+2025-02-06 20:29:29,651 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BOGATYNIA.csv
+2025-02-06 20:29:29,651 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BOLES£AWÓW.csv
+2025-02-06 20:29:29,661 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BORUSOWA.csv
+2025-02-06 20:29:29,668 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BRENNA.csv
+2025-02-06 20:29:29,678 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BUKOWINA TATRZAÑSKA.csv
+2025-02-06 20:29:29,679 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\BYDGOSZCZ.csv
+2025-02-06 20:29:29,694 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CEBER.csv
+2025-02-06 20:29:29,695 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CHORZELÓW.csv
+2025-02-06 20:29:29,708 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CHRZ¥STOWO.csv
+2025-02-06 20:29:29,712 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CHWA£KOWICE.csv
+2025-02-06 20:29:29,729 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CICIBÓR.csv
+2025-02-06 20:29:29,729 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CIESZANÓW.csv
+2025-02-06 20:29:29,787 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\CIESZYN.csv
+2025-02-06 20:29:29,795 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DAR£OWO.csv
+2025-02-06 20:29:29,803 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DOBCZYCE.csv
+2025-02-06 20:29:29,811 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DOBROCIN.csv
+2025-02-06 20:29:29,821 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DOBROGOSZCZ.csv
+2025-02-06 20:29:29,827 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DOLINA PIÊCIU STAWÓW.csv
+2025-02-06 20:29:29,836 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DRONIOWICE.csv
+2025-02-06 20:29:29,844 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DUKLA.csv
+2025-02-06 20:29:29,844 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DYNÓW.csv
+2025-02-06 20:29:29,857 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\DZIWNÓW.csv
+2025-02-06 20:29:29,860 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\D£UGOPOLE-ZDRÓJ.csv
+2025-02-06 20:29:29,868 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\FROMBORK.csv
+2025-02-06 20:29:29,876 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GDAÑSK-RÊBIECHOWO.csv
+2025-02-06 20:29:29,884 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GDAÑSK-ŒWIBNO.csv
+2025-02-06 20:29:29,892 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GDYNIA.csv
+2025-02-06 20:29:29,900 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GNIEZNO.csv
+2025-02-06 20:29:29,907 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GOLENIÓW.csv
+2025-02-06 20:29:29,910 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GORZYÑ.csv
+2025-02-06 20:29:29,920 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GO£DAP.csv
+2025-02-06 20:29:29,925 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GRABIK.csv
+2025-02-06 20:29:29,928 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GRABOWNICA.csv
+2025-02-06 20:29:29,938 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GRODKÓW.csv
+2025-02-06 20:29:29,942 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\GRUDZI¥DZ.csv
+2025-02-06 20:29:29,951 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\G£ODOWO.csv
+2025-02-06 20:29:29,955 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\G£UBCZYCE.csv
+2025-02-06 20:29:29,960 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\G£UCHO£AZY.csv
+2025-02-06 20:29:29,971 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\HALA G¥SIENICOWA.csv
+2025-02-06 20:29:29,974 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\HALA ORNAK.csv
+2025-02-06 20:29:29,983 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\IGO£OMIA.csv
+2025-02-06 20:29:29,993 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\INWA£D.csv
+2025-02-06 20:29:29,999 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ISTEBNA-KUBALONKA.csv
+2025-02-06 20:29:30,007 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JAB£ONKA.csv
+2025-02-06 20:29:30,010 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JAKUSZYCE.csv
+2025-02-06 20:29:30,015 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JARCZEW.csv
+2025-02-06 20:29:30,025 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JAROCIN.csv
+2025-02-06 20:29:30,032 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JASTRZÊBIA.csv
+2025-02-06 20:29:30,041 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JELCZ-LASKOWICE.csv
+2025-02-06 20:29:30,051 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\JÊDRZEJÓW-SUDÓ£.csv
+2025-02-06 20:29:30,096 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KARPACZ.csv
+2025-02-06 20:29:30,112 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KAR¯NICZKA.csv
+2025-02-06 20:29:30,125 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KATOWICE PYRZOWICE.csv
+2025-02-06 20:29:30,128 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KMIECIN.csv
+2025-02-06 20:29:30,195 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KOMAÑCZA.csv
+2025-02-06 20:29:30,195 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KORFANTÓW.csv
+2025-02-06 20:29:30,215 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KOŒCIERZYNA.csv
+2025-02-06 20:29:30,224 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KO£UDA WIELKA.csv
+2025-02-06 20:29:30,231 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KRAKÓW-OBSERWATORIUM.csv
+2025-02-06 20:29:30,247 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KROŒCIENKO.csv
+2025-02-06 20:29:30,255 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KRYNICA.csv
+2025-02-06 20:29:30,258 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KRZY¯.csv
+2025-02-06 20:29:30,264 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\KÓRNIK.csv
+2025-02-06 20:29:30,274 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LALIKI.csv
+2025-02-06 20:29:30,280 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LEGIONOWO.csv
+2025-02-06 20:29:30,291 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LGOTA GÓRNA.csv
+2025-02-06 20:29:30,299 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LIDZBARK.csv
+2025-02-06 20:29:30,305 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LIDZBARK WARMIÑSKI.csv
+2025-02-06 20:29:30,313 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LIMANOWA.csv
+2025-02-06 20:29:30,322 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LISEWO.csv
+2025-02-06 20:29:30,330 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\LUBINICKO-ŒWIEBODZIN.csv
+2025-02-06 20:29:30,338 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\L¥DEK-ZDRÓJ.csv
+2025-02-06 20:29:30,360 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MAKÓW PODHALAÑSKI.csv
+2025-02-06 20:29:30,371 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MIASTKO.csv
+2025-02-06 20:29:30,379 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MIECHÓW.csv
+2025-02-06 20:29:30,388 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MIZERNA.csv
+2025-02-06 20:29:30,404 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MUSZYNA.csv
+2025-02-06 20:29:30,412 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\MYSZYNIEC.csv
+2025-02-06 20:29:30,417 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\NAMYS£ÓW.csv
+2025-02-06 20:29:30,425 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\NIEDZICA.csv
+2025-02-06 20:29:30,442 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\NOWY DWÓR.csv
+2025-02-06 20:29:30,452 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\NOWY LUBLINIEC.csv
+2025-02-06 20:29:30,460 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\OBIDOWA.csv
+2025-02-06 20:29:30,467 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\OLECKO.csv
+2025-02-06 20:29:30,484 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\OLEWIN.csv
+2025-02-06 20:29:30,500 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\OTMUCHÓW.csv
+2025-02-06 20:29:30,510 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PAPROTKI.csv
+2025-02-06 20:29:30,516 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PAPROÆ.csv
+2025-02-06 20:29:30,526 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PIWNICZNA.csv
+2025-02-06 20:29:30,534 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\POLANA CHOCHO£OWSKA.csv
+2025-02-06 20:29:30,544 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\POLKOWICE DOLNE.csv
+2025-02-06 20:29:30,554 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PORONIN.csv
+2025-02-06 20:29:30,560 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\POŒWIÊTNE.csv
+2025-02-06 20:29:30,570 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PRABUTY.csv
+2025-02-06 20:29:30,584 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PRZELEWICE.csv
+2025-02-06 20:29:30,588 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PSZCZYNA.csv
+2025-02-06 20:29:30,596 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PSZENNO.csv
+2025-02-06 20:29:30,604 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PTASZKOWA.csv
+2025-02-06 20:29:30,608 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PUCZNIEW.csv
+2025-02-06 20:29:30,615 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PU£AWY.csv
+2025-02-06 20:29:30,652 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\PU£TUSK.csv
+2025-02-06 20:29:30,677 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\RABKA.csv
+2025-02-06 20:29:30,684 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\RADOSTOWO.csv
+2025-02-06 20:29:30,698 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\RADZYÑ.csv
+2025-02-06 20:29:30,714 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ROZEWIE.csv
+2025-02-06 20:29:30,729 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\RÓ¯ANYSTOK.csv
+2025-02-06 20:29:30,741 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SANOK-TREPCZA.csv
+2025-02-06 20:29:30,752 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SIELEC.csv
+2025-02-06 20:29:30,762 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SIERADZ.csv
+2025-02-06 20:29:30,768 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SILNICZKA.csv
+2025-02-06 20:29:30,778 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SKIERNIEWICE.csv
+2025-02-06 20:29:30,778 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SMOLICE.csv
+2025-02-06 20:29:30,789 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SOBIESZYN.csv
+2025-02-06 20:29:30,795 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SOLINA-JAWOR.csv
+2025-02-06 20:29:30,795 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\STARE OLESNO.csv
+2025-02-06 20:29:30,804 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\STASZÓW.csv
+2025-02-06 20:29:30,812 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\STRZY¯ÓW.csv
+2025-02-06 20:29:30,820 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\STUPOSIANY.csv
+2025-02-06 20:29:30,828 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SUKOWICE.csv
+2025-02-06 20:29:30,828 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SZAMOTU£Y-BABORÓWKO.csv
+2025-02-06 20:29:30,828 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SZCZAWNO-ZDRÓJ.csv
+2025-02-06 20:29:30,846 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SZCZYTNO.csv
+2025-02-06 20:29:30,853 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SZEPIETOWO.csv
+2025-02-06 20:29:30,862 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\SZKLARSKA PORÊBA.csv
+2025-02-06 20:29:30,862 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\S£OSZÓW.csv
+2025-02-06 20:29:30,878 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\S£UPCA.csv
+2025-02-06 20:29:30,883 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\TARNÓW.csv
+2025-02-06 20:29:30,890 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\TERKA.csv
+2025-02-06 20:29:30,899 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\TOMASZÓW BOLES£AWIECKI.csv
+2025-02-06 20:29:30,903 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\TOMASZÓW LUBELSKI.csv
+2025-02-06 20:29:30,911 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WARSZAWA-BIELANY.csv
+2025-02-06 20:29:30,916 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WARSZAWA-FILTRY.csv
+2025-02-06 20:29:30,920 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WARSZAWA-OBSERWATORIUM II.csv
+2025-02-06 20:29:30,928 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WIELICHOWO.csv
+2025-02-06 20:29:30,928 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WIERZCHOWO.csv
+2025-02-06 20:29:30,939 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WIS£A.csv
+2025-02-06 20:29:30,945 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WITASZYCE.csv
+2025-02-06 20:29:30,957 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WYSOKIE.csv
+2025-02-06 20:29:30,962 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\WYSOWA.csv
+2025-02-06 20:29:30,967 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ZAWADA.csv
+2025-02-06 20:29:30,975 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ZAWOJA.csv
+2025-02-06 20:29:30,983 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ZGORZELEC.csv
+2025-02-06 20:29:30,986 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\Z¥BKOWICE.csv
+2025-02-06 20:29:30,997 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ŒLIWICE.csv
+2025-02-06 20:29:31,002 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ŒWIERADÓW-ZDRÓJ.csv
+2025-02-06 20:29:31,002 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ŒWIERKLANIEC.csv
+2025-02-06 20:29:31,015 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\ŒWIÊTY KRZY¯.csv
+2025-02-06 20:29:31,018 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\£AZISKA.csv
+2025-02-06 20:29:31,027 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\£AZY.csv
+2025-02-06 20:29:31,032 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\£OPUSZNA.csv
+2025-02-06 20:29:31,035 - meteopy.preprocessing.imgw_handler - INFO - Zapisano dane stacji: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated\04_2004\£¥CKO.csv
+2025-02-06 20:29:31,035 - meteopy.preprocessing.imgw_handler - INFO - Podzia³ danych zakoñczony.
+2025-02-06 20:29:31,043 - meteopy.eda.imgw_eda_visualizer - INFO - Katalog wynikowy utworzony: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004
+2025-02-06 20:29:31,045 - meteopy.eda.imgw_eda_visualizer - INFO - Rozpoczêcie wyboru stacji meteorologicznych.
+2025-02-06 20:29:35,955 - meteopy.eda.imgw_eda_visualizer - INFO - Dodano stacjê: ³aziska
+2025-02-06 20:29:38,609 - meteopy.eda.imgw_eda_visualizer - INFO - Wybrane stacje: ['³aziska']
+2025-02-06 20:29:40,559 - meteopy.eda.imgw_eda_visualizer - INFO - Wybrano pomiar: Œrednie dobowe zachmurzenie ogólne [oktanty]
+2025-02-06 20:29:41,361 - meteopy.eda.imgw_eda_visualizer - INFO - Zapisano wykres: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\timeseries\Œrednie dobowe zachmurzenie ogólne [oktanty]_³aziska.png
+2025-02-06 20:29:41,842 - meteopy.eda.imgw_eda_visualizer - INFO - Zapisano histogram: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\histogram\Œrednie dobowe zachmurzenie ogólne [oktanty]_³aziska_histogram.png
+2025-02-06 20:29:42,249 - meteopy.eda.imgw_eda_visualizer - INFO - Zapisano boxplot: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\boxplot\Œrednie dobowe zachmurzenie ogólne [oktanty]_³aziska_boxplot.png
+2025-02-06 20:29:42,249 - meteopy.statistics.imgw_statistics - INFO - Utworzono katalog statystyk: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\statistics/04_2004
+2025-02-06 20:29:42,249 - meteopy.statistics.imgw_statistics - INFO - Wczytano dane dla stacji: ³aziska z pliku C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\separated/04_2004/£AZISKA.csv
+2025-02-06 20:29:42,273 - meteopy.statistics.imgw_statistics - INFO - Zapisano podstawowe statystyki do pliku: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\statistics/04_2004/proste_dane_Œrednie dobowe zachmurzenie ogólne [oktanty]_³aziska.csv
+2025-02-06 20:29:42,280 - meteopy.statistics.imgw_statistics - INFO - Zapisano macierz korelacji dla stacji ³aziska do pliku: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\statistics/04_2004/matrix_korelacji_³aziska.csv
+2025-02-06 20:29:42,280 - meteopy.forecasting.imgw_simple_forecaster - INFO - Rozpoczynam prognozowanie dla folderu: 04_2004
+2025-02-06 20:29:42,361 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wczytano dane historyczne z: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\data\all_stations\04_2004\all_stations.csv
+2025-02-06 20:29:42,367 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Œrednia dobowa temperatura [°C]
+2025-02-06 20:29:42,781 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa temperatura [°C]_historical_fit_plot.png
+2025-02-06 20:29:43,168 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa temperatura [°C]_forecast_2025_plot.png
+2025-02-06 20:29:43,168 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Œrednia dobowa wilgotnoœæ wzglêdna [%]
+2025-02-06 20:29:43,584 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa wilgotnoœæ wzglêdna [%]_historical_fit_plot.png
+2025-02-06 20:29:43,975 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa wilgotnoœæ wzglêdna [%]_forecast_2025_plot.png
+2025-02-06 20:29:43,975 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Œrednia dobowa prêdkoœæ wiatru [m/s]
+2025-02-06 20:29:44,400 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa prêdkoœæ wiatru _historical_fit_plot.png
+2025-02-06 20:29:44,752 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednia dobowa prêdkoœæ wiatru _forecast_2025_plot.png
+2025-02-06 20:29:44,752 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Œrednie dobowe zachmurzenie ogólne [oktanty]
+2025-02-06 20:29:45,183 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednie dobowe zachmurzenie ogólne [oktanty]_historical_fit_plot.png
+2025-02-06 20:29:45,543 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Œrednie dobowe zachmurzenie ogólne [oktanty]_forecast_2025_plot.png
+2025-02-06 20:29:45,543 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Maksymalna temperatura dobowa [°C]
+2025-02-06 20:29:46,218 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Maksymalna temperatura dobowa [°C]_historical_fit_plot.png
+2025-02-06 20:29:46,594 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Maksymalna temperatura dobowa [°C]_forecast_2025_plot.png
+2025-02-06 20:29:46,594 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Minimalna temperatura dobowa [°C]
+2025-02-06 20:29:46,968 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Minimalna temperatura dobowa [°C]_historical_fit_plot.png
+2025-02-06 20:29:47,300 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Minimalna temperatura dobowa [°C]_forecast_2025_plot.png
+2025-02-06 20:29:47,300 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Temperatura minimalna przy gruncie [°C]
+2025-02-06 20:29:47,672 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Temperatura minimalna przy gruncie [°C]_historical_fit_plot.png
+2025-02-06 20:29:47,987 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Temperatura minimalna przy gruncie [°C]_forecast_2025_plot.png
+2025-02-06 20:29:47,987 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Suma dobowa opadów [mm]
+2025-02-06 20:29:48,350 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Suma dobowa opadów [mm]_historical_fit_plot.png
+2025-02-06 20:29:48,699 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Suma dobowa opadów [mm]_forecast_2025_plot.png
+2025-02-06 20:29:48,699 - meteopy.forecasting.imgw_simple_forecaster - INFO - Przetwarzanie kolumny: Wysokoœæ pokrywy œnie¿nej [cm]
+2025-02-06 20:29:49,142 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres dopasowania zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Wysokoœæ pokrywy œnie¿nej [cm]_historical_fit_plot.png
+2025-02-06 20:29:49,621 - meteopy.forecasting.imgw_simple_forecaster - INFO - Wykres prognozy zapisano: C:\Users\48666\Desktop\pajton1\python-1-project-MilenaDziepak\charts\04_2004\prognoses\Wysokoœæ pokrywy œnie¿nej [cm]_forecast_2025_plot.png
+2025-02-06 20:29:49,621 - meteopy.forecasting.imgw_simple_forecaster - INFO - Prognozowanie zakoñczone dla folderu: 04_2004
